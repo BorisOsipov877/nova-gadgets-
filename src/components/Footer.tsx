@@ -7,7 +7,6 @@ const COLUMNS: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Audio", href: "/?category=Audio#catalog" },
       { label: "Wearables", href: "/?category=Wearables#catalog" },
       { label: "Accessories", href: "/?category=Accessories#catalog" },
-      { label: "Computers", href: "/?category=Computers#catalog" },
     ],
   },
   {
