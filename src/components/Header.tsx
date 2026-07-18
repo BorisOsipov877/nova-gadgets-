@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useCart } from "@/lib/cart-context";
 
-const NAV = ["Audio", "Wearables", "Accessories", "Computers"];
+const NAV = ["Audio", "Wearables", "Accessories"];
 
 export default function Header() {
   const { totalItems } = useCart();
